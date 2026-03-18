@@ -1,0 +1,35 @@
+.container {
+    max: width 1200px;
+    border: 1px solid red;
+    width: 1200px;
+    margin: 5px auto;
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+}  
+
+.box {
+    width: 200px;
+    height: 200px;
+    border: 1px solid blue;
+    background-color: lightblue;
+    transition: all 0,4s;
+}
+.box-2 {
+    width: 49%;
+    background-color: lightcoral;
+}
+.box-3 {
+    width: 32.5%;
+    background-color: lightgreen;
+}
+.box-1 {
+    width: 99%;
+    background-color: lightcyan;
+}
+.box-hover {
+    background-color: blue;
+}
+.box:active {
+    background-color: blueviolet;
+}
